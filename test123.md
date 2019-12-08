@@ -1,1 +1,1 @@
-Welcome to the testforhooks wiki!
+some test
